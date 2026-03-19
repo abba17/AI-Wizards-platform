@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Wizards – Intelligent AI Agents for Your Business</title>
+  <meta name="description" content="Build and deploy powerful AI agents in minutes. Train on your business data, embed anywhere, and let AI Wizards handle your customers 24/7." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="18" fill="url(#lg1)"/>
+            <path d="M18 8l2.5 6.5H27l-5.5 4 2 6.5L18 21l-5.5 4 2-6.5L9 14.5h6.5z" fill="white"/>
+            <defs>
+              <linearGradient id="lg1" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#7C3AED"/>
+                <stop offset="1" stop-color="#C026D3"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">AI <strong>Wizards</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#platform">Platform</a>
+        <a href="#agencies">For Agencies</a>
+        <a href="#integrations">Integrations</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#" class="btn btn-ghost">Log In</a>
+        <a href="#" class="btn btn-primary">Get Started →</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#platform">Platform</a>
+      <a href="#agencies">For Agencies</a>
+      <a href="#integrations">Integrations</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#" class="btn btn-primary" style="margin-top:1rem;display:inline-block;">Get Started →</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Trusted by 10,000+ businesses worldwide
+      </div>
+      <h1 class="hero-title">
+        AI Wizards That Know<br/>
+        <span class="gradient-text">Your Business,</span><br/>
+        Live in Minutes
+      </h1>
+      <p class="hero-sub">
+        The easiest, most flexible platform to build classic flow-based bots,
+        powerful generative AI agents, or a magical hybrid of both — no code required.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary btn-lg">Start for Free →</a>
+        <a href="#" class="btn btn-outline btn-lg">Watch Demo</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>10,000+</strong>
+          <span>Active Users</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>58,000+</strong>
+          <span>Agents Created</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>Since 2019</strong>
+          <span>Established</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>24/7</strong>
+          <span>AI Availability</span>
+        </div>
+      </div>
+
+      <!-- Dashboard mockup -->
+      <div class="hero-dashboard">
+        <div class="dashboard-bar">
+          <span class="db-dot red"></span>
+          <span class="db-dot yellow"></span>
+          <span class="db-dot green"></span>
+          <span class="db-title">AI Wizards Dashboard</span>
+        </div>
+        <div class="dashboard-body">
+          <aside class="db-sidebar">
+            <div class="db-sidebar-item active">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Dashboard
+            </div>
+            <div class="db-sidebar-item">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 8v4l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              My Agents
+            </div>
+            <div class="db-sidebar-item">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Conversations
+            </div>
+            <div class="db-sidebar-item">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Analytics
+            </div>
+            <div class="db-sidebar-item">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path d="M19.07 4.93l-1.41 1.41M5.34 18.66l-1.41 1.41M3 12H1M23 12h-2M19.07 19.07l-1.41-1.41M5.34 5.34L3.93 3.93M12 3V1M12 23v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Settings
+            </div>
+          </aside>
+          <main class="db-main">
+            <div class="db-cards">
+              <div class="db-card">
+                <span class="db-card-label">Active Agents</span>
+                <strong class="db-card-val purple">12</strong>
+              </div>
+              <div class="db-card">
+                <span class="db-card-label">Conversations Today</span>
+                <strong class="db-card-val green">1,284</strong>
+              </div>
+              <div class="db-card">
+                <span class="db-card-label">Leads Captured</span>
+                <strong class="db-card-val pink">347</strong>
+              </div>
+            </div>
+            <div class="db-chat-preview">
+              <div class="chat-msg bot">
+                <div class="chat-avatar">W</div>
+                <div class="chat-bubble">Hi! I'm your AI Wizard. How can I help you today?</div>
+              </div>
+              <div class="chat-msg user">
+                <div class="chat-bubble">What are your pricing plans?</div>
+                <div class="chat-avatar user-av">U</div>
+              </div>
+              <div class="chat-msg bot">
+                <div class="chat-avatar">W</div>
+                <div class="chat-bubble">We have Starter, Pro, and Agency plans starting at $19/mo. Would you like a full breakdown? ✨</div>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOGOS STRIP ===== -->
+  <section class="logos-strip">
+    <div class="container">
+      <p class="logos-label">Works seamlessly with your existing tools</p>
+      <div class="logos-row">
+        <span class="logo-pill">WordPress</span>
+        <span class="logo-pill">Framer</span>
+        <span class="logo-pill">Webflow</span>
+        <span class="logo-pill">Shopify</span>
+        <span class="logo-pill">Wix</span>
+        <span class="logo-pill">Squarespace</span>
+        <span class="logo-pill">ClickFunnels</span>
+        <span class="logo-pill">Any Website</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Flexibility First</span>
+        <h2>One Platform, <span class="gradient-text">Infinite Possibilities</span></h2>
+        <p>Choose your magic style — classic flows, cutting-edge AI, or a powerful blend of both.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card feature-card--highlight">
+          <div class="feature-icon purple">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Classic Flow Builder</h3>
+          <p>Design precise conversation paths with our intuitive drag-and-drop visual editor. Perfect for structured, predictable interactions.</p>
+          <ul class="feature-list">
+            <li>Visual drag-and-drop interface</li>
+            <li>Conditional logic branching</li>
+            <li>Reusable flow components</li>
+          </ul>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon pink">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="white" stroke-width="2"/><path d="M12 8v4l3 3" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Generative AI Mode</h3>
+          <p>Harness GPT-powered intelligence. Your agent understands context, answers nuanced questions, and holds natural conversations.</p>
+          <ul class="feature-list">
+            <li>Powered by GPT-4 & Claude</li>
+            <li>Context-aware responses</li>
+            <li>Natural language understanding</li>
+          </ul>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon violet">
+            <svg width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M12 2l3 6.5L22 9l-5 4.5 1.5 7L12 17l-6.5 3.5L7 13.5 2 9l7-0.5z" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Hybrid Wizard Approach</h3>
+          <p>The best of both worlds — combine flow precision with AI intelligence to build truly magical customer experiences.</p>
+          <ul class="feature-list">
+            <li>Mix flows + AI seamlessly</li>
+            <li>AI fallback for unknown queries</li>
+            <li>Human handoff support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SETUP SECTION ===== -->
+  <section class="setup section" id="setup">
+    <div class="container setup-inner">
+      <div class="setup-text">
+        <span class="tag">Lightning Fast Setup</span>
+        <h2>Live in <span class="gradient-text">Under 5 Minutes</span></h2>
+        <p>No developers, no headaches. Point AI Wizards at your business and watch the magic happen.</p>
+        <div class="setup-steps">
+          <div class="setup-step">
+            <div class="step-num">1</div>
+            <div>
+              <strong>URL Training</strong>
+              <p>Paste your website link — AI Wizards scrapes and learns your entire content instantly.</p>
+            </div>
+          </div>
+          <div class="setup-step">
+            <div class="step-num">2</div>
+            <div>
+              <strong>Custom Prompting</strong>
+              <p>Define your agent's personality, tone, and scope with plain-English instructions.</p>
+            </div>
+          </div>
+          <div class="setup-step">
+            <div class="step-num">3</div>
+            <div>
+              <strong>One-Line Embed</strong>
+              <p>Copy a single script tag and paste it into any website. Done.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="setup-visual">
+        <div class="code-card">
+          <div class="code-card-header">
+            <span class="db-dot red"></span>
+            <span class="db-dot yellow"></span>
+            <span class="db-dot green"></span>
+            <span style="margin-left:8px;font-size:12px;color:#9ca3af;">embed.html</span>
+          </div>
+          <div class="code-body">
+            <pre><code><span class="c-comment"><!-- 1. Add this to your &lt;head&gt; --></span>
+<span class="c-tag">&lt;script</span>
+  <span class="c-attr">src</span>=<span class="c-str">"https://cdn.aiwizards.ai/widget.js"</span>
+  <span class="c-attr">data-agent-id</span>=<span class="c-str">"wiz_your_id"</span>
+<span class="c-tag">&gt;&lt;/script&gt;</span>
+
+<span class="c-comment"><!-- That's it! 🎉 Your AI Wizard is live --></span></code></pre>
+          </div>
+        </div>
+        <div class="widget-preview">
+          <div class="widget-bubble">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" fill="white"/></svg>
+          </div>
+          <div class="widget-popup">
+            <div class="widget-header">
+              <div class="widget-avatar">W</div>
+              <div>
+                <strong>AI Wizard</strong>
+                <span class="online-dot"></span>
+              </div>
+            </div>
+            <div class="widget-msg">Hello! How can I help you today? ✨</div>
+            <div class="widget-input">Type a message...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLATFORM ===== -->
+  <section class="platform section" id="platform">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Platform</span>
+        <h2>Deploy <span class="gradient-text">Anywhere,</span> Any Way</h2>
+        <p>Fully customizable widgets that match your brand perfectly — floating, inline, or fullscreen.</p>
+      </div>
+      <div class="platform-grid">
+        <div class="platform-card">
+          <div class="platform-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" stroke="url(#pg1)" stroke-width="2"/><path d="M3 9h18" stroke="url(#pg1)" stroke-width="2"/><defs><linearGradient id="pg1" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#C026D3"/></linearGradient></defs></svg>
+          </div>
+          <h3>Visual Flow Builder</h3>
+          <p>Design entire conversation trees visually. Drag nodes, draw connections, test instantly.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><circle cx="19" cy="19" r="3" stroke="url(#pg2)" stroke-width="2"/><path d="M19 16V8a7 7 0 00-7-7H5" stroke="url(#pg2)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="pg2" x1="3" y1="1" x2="22" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#C026D3"/></linearGradient></defs></svg>
+          </div>
+          <h3>Floating Widget</h3>
+          <p>Classic chat bubble in any corner of your page. Non-intrusive, always available.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" stroke="url(#pg3)" stroke-width="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" stroke="url(#pg3)" stroke-width="2"/><defs><linearGradient id="pg3" x1="2" y1="5" x2="22" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#C026D3"/></linearGradient></defs></svg>
+          </div>
+          <h3>Inline Embed</h3>
+          <p>Embed directly into any page section — landing pages, product pages, contact forms.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="url(#pg4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="pg4" x1="4" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#C026D3"/></linearGradient></defs></svg>
+          </div>
+          <h3>Deep Customization</h3>
+          <p>Colors, fonts, avatars, positioning, RTL support, 50+ languages. Your brand, your rules.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="url(#pg5)" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="url(#pg5)" stroke-width="2"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="url(#pg5)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="pg5" x1="0" y1="3" x2="23" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#C026D3"/></linearGradient></defs></svg>
+          </div>
+          <h3>Human Handoff</h3>
+          <p>Seamlessly escalate complex queries to your human agents without losing conversation context.</p>
+        </div>
+        <div class="platform-card">
+          <div class="platform-icon">
+            <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6" stroke="url(#pg6)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="pg6" x1="6" y1="4" x2="18" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#7C3AED"/><stop offset="1" stop-color="#C026D3"/></linearGradient></defs></svg>
+          </div>
+          <h3>Advanced Analytics</h3>
+          <p>Track conversations, leads, engagement rates, and agent performance from one dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== USE CASES ===== -->
+  <section class="usecases section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Use Cases</span>
+        <h2>Cast a Spell on <span class="gradient-text">Every Touchpoint</span></h2>
+        <p>From support to sales, AI Wizards handles it all, around the clock.</p>
+      </div>
+      <div class="usecases-grid">
+        <div class="usecase-card">
+          <div class="usecase-emoji">🎯</div>
+          <h3>Lead Generation</h3>
+          <p>Qualify visitors, capture contact details, and book meetings automatically — while you sleep.</p>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-emoji">🛠️</div>
+          <h3>Customer Support</h3>
+          <p>Resolve 80% of support tickets instantly. Reduce wait times and delight your customers 24/7.</p>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-emoji">🛍️</div>
+          <h3>E-commerce Assistant</h3>
+          <p>Product recommendations, order tracking, FAQ handling — your best sales associate, automated.</p>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-emoji">📅</div>
+          <h3>Appointment Booking</h3>
+          <p>Let visitors book, reschedule, and confirm appointments without ever touching your inbox.</p>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-emoji">📚</div>
+          <h3>Knowledge Base</h3>
+          <p>Train on your docs, FAQs, and content. Answer any question with accurate, contextual responses.</p>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-emoji">✨</div>
+          <h3>Creative Bots</h3>
+          <p>Story bots, quiz bots, personality bots — unlimited creative applications for engaging experiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AGENCIES ===== -->
+  <section class="agencies section" id="agencies">
+    <div class="container agencies-inner">
+      <div class="agencies-text">
+        <span class="tag">For Agencies</span>
+        <h2>Resell AI Magic <span class="gradient-text">Under Your Brand</span></h2>
+        <p>Scale your agency with AI Wizards white-label. Manage all client accounts from one powerful dashboard.</p>
+        <div class="agencies-features">
+          <div class="agency-feature">
+            <div class="agency-check">✓</div>
+            <div>
+              <strong>Pro Branding</strong>
+              <p>Replace AI Wizards logo with your agency brand across all client-facing interfaces.</p>
+            </div>
+          </div>
+          <div class="agency-feature">
+            <div class="agency-check">✓</div>
+            <div>
+              <strong>Custom Domain</strong>
+              <p>Host the platform on your own domain. Clients see only your brand, never ours.</p>
+            </div>
+          </div>
+          <div class="agency-feature">
+            <div class="agency-check">✓</div>
+            <div>
+              <strong>Client Sub-Accounts</strong>
+              <p>Create and manage unlimited client accounts from your central agency dashboard.</p>
+            </div>
+          </div>
+          <div class="agency-feature">
+            <div class="agency-check">✓</div>
+            <div>
+              <strong>No Markup Fees</strong>
+              <p>Fair, transparent pricing. Charge your clients whatever you like — we never interfere.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn btn-primary btn-lg" style="margin-top:2rem;">Learn More About Agencies →</a>
+      </div>
+      <div class="agencies-visual">
+        <div class="agency-diagram">
+          <div class="agency-hub">
+            <span>Your Agency</span>
+          </div>
+          <div class="agency-clients">
+            <div class="agency-client">Client A</div>
+            <div class="agency-client">Client B</div>
+            <div class="agency-client">Client C</div>
+            <div class="agency-client">Client D</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTEGRATIONS ===== -->
+  <section class="integrations section" id="integrations">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Integrations</span>
+        <h2>Connect to <span class="gradient-text">5,000+ Apps</span></h2>
+        <p>Plug into your entire tech stack. Native integrations plus Zapier, Make, and n8n for unlimited connections.</p>
+      </div>
+      <div class="integrations-grid">
+        <div class="integration-card">
+          <div class="int-icon" style="background:#FF6B35;">Z</div>
+          <strong>Zapier</strong>
+          <span>5,000+ apps</span>
+        </div>
+        <div class="integration-card">
+          <div class="int-icon" style="background:#6D00CC;">M</div>
+          <strong>Make.com</strong>
+          <span>Automation</span>
+        </div>
+        <div class="integration-card">
+          <div class="int-icon" style="background:#0F9D58;">G</div>
+          <strong>Google Sheets</strong>
+          <span>Data sync</span>
+        </div>
+        <div class="integration-card">
+          <div class="int-icon" style="background:#EA4335;">n</div>
+          <strong>n8n</strong>
+          <span>Open source</span>
+        </div>
+        <div class="integration-card">
+          <div class="int-icon" style="background:#F4B400;">P</div>
+          <strong>Pabbly</strong>
+          <span>Workflows</span>
+        </div>
+        <div class="integration-card">
+          <div class="int-icon" style="background:#7C3AED;">@</div>
+          <strong>Email Alerts</strong>
+          <span>Notifications</span>
+        </div>
+        <div class="integration-card">
+          <div class="int-icon" style="background:#C026D3;">W</div>
+          <strong>Webhooks</strong>
+          <span>Any API</span>
+        </div>
+        <div class="integration-card">
+          <div class="int-icon" style="background:#0284C7;">D</div>
+          <strong>Dashboard</strong>
+          <span>Analytics</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Pricing</span>
+        <h2>Simple, <span class="gradient-text">Transparent Pricing</span></h2>
+        <p>Start free, scale as you grow. No hidden fees, no surprises.</p>
+      </div>
+      <div class="pricing-toggle">
+        <button class="toggle-btn active" id="monthlyBtn">Monthly</button>
+        <button class="toggle-btn" id="annualBtn">Annual <span class="save-badge">Save 20%</span></button>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount" data-monthly="19" data-annual="15">19</span>
+            <span class="price-period">/month</span>
+          </div>
+          <p class="plan-desc">Perfect for individuals and small websites.</p>
+          <ul class="plan-features">
+            <li>✓ 3 AI Agents</li>
+            <li>✓ 1,000 conversations/mo</li>
+            <li>✓ GPT-4 powered</li>
+            <li>✓ Flow Builder</li>
+            <li>✓ Basic analytics</li>
+            <li>✓ Email support</li>
+          </ul>
+          <a href="#" class="btn btn-outline" style="width:100%;text-align:center;">Get Started</a>
+        </div>
+        <div class="pricing-card pricing-card--featured">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount" data-monthly="49" data-annual="39">49</span>
+            <span class="price-period">/month</span>
+          </div>
+          <p class="plan-desc">For growing businesses that need more power.</p>
+          <ul class="plan-features">
+            <li>✓ 15 AI Agents</li>
+            <li>✓ 10,000 conversations/mo</li>
+            <li>✓ GPT-4 + Claude AI</li>
+            <li>✓ Flow Builder + Hybrid</li>
+            <li>✓ Advanced analytics</li>
+            <li>✓ Integrations (Zapier, Make)</li>
+            <li>✓ Custom branding</li>
+            <li>✓ Priority support</li>
+          </ul>
+          <a href="#" class="btn btn-primary" style="width:100%;text-align:center;">Get Started →</a>
+        </div>
+        <div class="pricing-card">
+          <div class="plan-name">Agency</div>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount" data-monthly="149" data-annual="119">149</span>
+            <span class="price-period">/month</span>
+          </div>
+          <p class="plan-desc">White-label solution for agencies and resellers.</p>
+          <ul class="plan-features">
+            <li>✓ Unlimited agents</li>
+            <li>✓ Unlimited conversations</li>
+            <li>✓ All AI models</li>
+            <li>✓ White-label branding</li>
+            <li>✓ Custom domain</li>
+            <li>✓ Client sub-accounts</li>
+            <li>✓ All integrations</li>
+            <li>✓ Dedicated support</li>
+          </ul>
+          <a href="#" class="btn btn-outline" style="width:100%;text-align:center;">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="cta-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+    </div>
+    <div class="container cta-inner">
+      <h2>Ready to Unleash the Magic?</h2>
+      <p>Join 10,000+ businesses using AI Wizards to automate conversations and grow revenue.</p>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-white btn-lg">Start Free Today →</a>
+        <a href="#" class="btn btn-ghost-white btn-lg">Talk to Sales</a>
+      </div>
+      <p class="cta-note">No credit card required · Setup in 5 minutes · Cancel anytime</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+              <circle cx="18" cy="18" r="18" fill="url(#flg1)"/>
+              <path d="M18 8l2.5 6.5H27l-5.5 4 2 6.5L18 21l-5.5 4 2-6.5L9 14.5h6.5z" fill="white"/>
+              <defs>
+                <linearGradient id="flg1" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#7C3AED"/>
+                  <stop offset="1" stop-color="#C026D3"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="logo-text">AI <strong>Wizards</strong></span>
+        </a>
+        <p>The smartest way to deploy AI agents on your website. Built for businesses, loved by teams.</p>
+        <p class="footer-copy">© 2026 AI Wizards. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#">AI Features</a>
+          <a href="#">Flow Builder</a>
+          <a href="#">Embed Widget</a>
+          <a href="#">Integrations</a>
+          <a href="#">Analytics</a>
+        </div>
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <a href="#">For Agencies</a>
+          <a href="#">White Label</a>
+          <a href="#">Lead Generation</a>
+          <a href="#">Customer Support</a>
+          <a href="#">E-commerce</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">Pricing</a>
+          <a href="#">Blog</a>
+          <a href="#">Documentation</a>
+          <a href="#">Support</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">GDPR</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
